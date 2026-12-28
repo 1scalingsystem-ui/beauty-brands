@@ -109,9 +109,9 @@ h1{font-size:clamp(42px,6.6vw,74px)}
       <div class="demo">
         <div class="stage" id="stage"><div class="orbit" id="orbit" aria-hidden="true"></div>
         <div class="phone" id="phone">
-          <video class="on" id="hv0" data-loop muted loop playsinline preload="auto" poster="media/skincare-hero.jpg" src="media/skincare-hero.mp4" aria-label="Sample skincare ad, playing without sound"></video>
-          <video id="hv1" data-loop muted loop playsinline preload="none" poster="media/hair-hero.jpg" src="media/hair-hero.mp4" aria-label="Sample hair ad, playing without sound"></video>
-          <video id="hv2" data-loop muted loop playsinline preload="none" poster="media/perfume-hero.jpg" src="media/perfume-hero.mp4" aria-label="Sample perfume ad, playing without sound"></video>
+          <video class="on" id="hv0" data-loop muted loop playsinline preload="auto" poster="skincare-hero.jpg" src="skincare-hero.mp4" aria-label="Sample skincare ad, playing without sound"></video>
+          <video id="hv1" data-loop muted loop playsinline preload="none" poster="hair-hero.jpg" src="hair-hero.mp4" aria-label="Sample hair ad, playing without sound"></video>
+          <video id="hv2" data-loop muted loop playsinline preload="none" poster="perfume-hero.jpg" src="perfume-hero.mp4" aria-label="Sample perfume ad, playing without sound"></video>
           <div class="bar"><i id="barI"></i></div>
           <button id="hear" class="cta">Watch with sound</button><div class="glass"></div>
         </div></div>
@@ -605,11 +605,11 @@ show(0); cycle();
 const box = {dropper:"0 0 120 250", jar:"0 0 180 140", pump:"0 0 130 250", tube:"0 0 110 250"};
 const tile = ([say, item, s, u, c, dark]) => `<div class="tile" style="--s:${s};--u:${u};${dark ? "--n:#fff;" : ""}"><span>${say}</span><svg viewBox="${box[item]}" aria-hidden="true" style="--c:${c}"><use href="#${item}"/></svg><i class="play"></i></div>`;
 $("old").innerHTML = Array(9).fill('<div class="tile"><span>Buy our serum</span><svg viewBox="0 0 120 250"><use href="#dropper"/></svg></div>').join("");
-const vids = SETTINGS.videos, m = (v, end) => "media/" + esc(v.id) + end;
+const vids = SETTINGS.videos, m = (v, end) => "" + esc(v.id) + end;
 $("new").innerHTML = vids.slice(0, 8).map((v, i) => `<button class="tile vid" id="w${i}" aria-label="Watch: ${esc(v.title)}"><video data-loop muted loop playsinline preload="none" poster="${m(v, ".jpg")}" src="${m(v, "-loop.mp4")}" tabindex="-1" aria-hidden="true"></video><i class="play"></i></button>`).join("");
 /* The 20 image ads: file number and the words on each */
 const shots = ["Glow", "Skin that drinks it in", "Soft, from shoulder to ankle", "3 drops. Done.", "Nothing on. Just skin.", "Swing", "Main character hair", "Soft. Full. Yours.", "Bad hair week?", "Smell expensive", "One dab. All eyes.", "Mmm.", "Not loud. Remembered.", "It's here!", "Long story. Long hair.", "Wait. Send me the link. Now.", "Gift her good hair", "Wash. Serum. Go.", "Good things drip", "Pat it in. Don't rub."];
-const file = (i, end = "") => `media/ads/ad${String(i + 1).padStart(2, "0")}${end}.jpg`;
+const file = (i, end = "") => `ad${String(i + 1).padStart(2, "0")}${end}.jpg`;
 $("stills").innerHTML = shots.map((_, i) => `<div class="tile shot"><img src="${file(i, "-s")}" alt="" loading="lazy"></div>`).join("");
 $("reel2").innerHTML = [0,5,9,13,1,14,3,10,17,6,16,11,2,15,18,7,12,19,8,4].map(i => `<figure><img src="${file(i)}" alt="Sample image ad: ${esc(shots[i])}" width="600" height="750" loading="lazy"></figure>`).join("");
 
