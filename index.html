@@ -548,9 +548,9 @@ const SETTINGS = {
     {id:"perfume",  title:"Perfume oil"},
     {id:"unboxing", title:"Hair unboxing"},
     {id:"glow",     title:"Glow serum"},
-    {id:"cream",    title:"Skin prep cream"},
-    {id:"mist",     title:"Luxury face mist"},
-    {id:"wellness", title:"Daily wellness"}
+    
+    
+    
   ],
   testimonials: []       // real words, used with permission: {text:"...", name:"..."}
 };
@@ -606,7 +606,7 @@ const box = {dropper:"0 0 120 250", jar:"0 0 180 140", pump:"0 0 130 250", tube:
 const tile = ([say, item, s, u, c, dark]) => `<div class="tile" style="--s:${s};--u:${u};${dark ? "--n:#fff;" : ""}"><span>${say}</span><svg viewBox="${box[item]}" aria-hidden="true" style="--c:${c}"><use href="#${item}"/></svg><i class="play"></i></div>`;
 $("old").innerHTML = Array(9).fill('<div class="tile"><span>Buy our serum</span><svg viewBox="0 0 120 250"><use href="#dropper"/></svg></div>').join("");
 const vids = SETTINGS.videos, m = (v, end) => "" + esc(v.id) + end;
-$("new").innerHTML = vids.slice(0, 8).map((v, i) => `<button class="tile vid" id="w${i}" aria-label="Watch: ${esc(v.title)}"><video data-loop muted loop playsinline preload="none" poster="${m(v, ".jpg")}" src="${m(v, "-loop.mp4")}" tabindex="-1" aria-hidden="true"></video><i class="play"></i></button>`).join("");
+$("new").innerHTML = vids.slice(0, 8).map((v, i) => `<button class="tile vid" id="w${i}" aria-label="Watch: ${esc(v.title)}"><video data-loop muted loop playsinline preload="none" poster="${m(v, ".jpg")}" src="${m(v, "-loop.mp4")}" tabindex="-1" aria-hidden="true"></video><i class="play"></i></button>`).join("") + [0, 1, 4].map(i => `<div class="tile pic"><img src="${m(vids[i], "-2.jpg")}" alt=""></div>`).join("");
 /* The 20 image ads: file number and the words on each */
 const shots = ["Glow", "Skin that drinks it in", "Soft, from shoulder to ankle", "3 drops. Done.", "Nothing on. Just skin.", "Swing", "Main character hair", "Soft. Full. Yours.", "Bad hair week?", "Smell expensive", "One dab. All eyes.", "Mmm.", "Not loud. Remembered.", "It's here!", "Long story. Long hair.", "Wait. Send me the link. Now.", "Gift her good hair", "Wash. Serum. Go.", "Good things drip", "Pat it in. Don't rub."];
 const file = (i, end = "") => `ad${String(i + 1).padStart(2, "0")}${end}.jpg`;
@@ -615,7 +615,7 @@ $("reel2").innerHTML = [0,5,9,13,1,14,3,10,17,6,16,11,2,15,18,7,12,19,8,4].map(i
 
 /* Floating ads, the running shelf and falling petals */
 const pic = v => `<div class="tile pic"><img src="${m(v, "-2.jpg")}" alt=""></div>`;
-$("orbit").innerHTML = [vids[3], vids[4], vids[5], vids[6]].map(pic).join("");
+$("orbit").innerHTML = [vids[3], vids[4], vids[1], vids[2]].map(pic).join("");
 const still = [0,5,9,13,3,14,17,1].map(i => `<div class="tile shot"><img src="${file(i)}" alt=""></div>`);
 const belt = vids.map((v, i) => pic(v) + still[i]).join("");
 $("belt").innerHTML = belt + belt;
