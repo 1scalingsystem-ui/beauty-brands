@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fresh Ads by Scaling System</title>
 <meta property="og:type" content="website">
-<meta property="og:title" content="50 new ads for your beauty brand, every month">
-<meta property="og:description" content="40 image ads and 10 AI videos for ₦365,000 a month. Love your first 3 videos, or get all your money back.">
+<meta property="og:title" content="10 new AI videos for your beauty brand, every month">
+<meta property="og:description" content="10 AI videos for ₦365,000 a month, plus 40 image ads as a bonus. Love your first 3 videos, or get all your money back.">
 <meta property="og:url" content="https://beauty-brands-theta.vercel.app/">
 <meta property="og:image" content="https://beauty-brands-theta.vercel.app/skincare-hero.jpg">
 <meta property="og:image:width" content="540">
 <meta property="og:image:height" content="960">
-<meta name="description" content="40 image ads and 10 AI videos for your beauty brand every month. No shoots, no chasing creators. Love your first 3 videos or get all your money back.">
+<meta name="description" content="10 AI videos for your beauty brand every month, plus 40 image ads as a bonus. No shoots, no chasing creators. Love your first 3 videos or get all your money back.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light;--wine:#4d0a2a;--deep:#330519;--petal:#fbd5da;--rose:#e8648a;--butter:#ffdf80;--white:#fff;--ink:#330519;--show:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--text:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -108,8 +108,8 @@ h1{font-size:clamp(42px,6.6vw,74px)}
     <nav><b>Fresh Ads<small style="display:block;font:500 13px/1.3 var(--text);letter-spacing:0">by Scaling System</small></b><a href="#price">See the price</a></nav>
     <div class="split">
       <div>
-        <h1>50 new ads for your beauty brand, every month</h1>
-        <p class="lead"><strong>40 image ads and 10 AI videos.</strong> No shoots. No chasing creators.</p>
+        <h1>10 new AI videos for your beauty brand, every month</h1>
+        <p class="lead"><strong>Plus 40 image ads as a bonus.</strong> No shoots. No chasing creators.</p>
         <a class="btn wa" id="heroBtn" href="#price">Ask for a January place</a>
         <p class="safe"><strong>Opens WhatsApp. No payment yet.</strong><br>Love your first 3 videos, or get all your money back.</p>
       </div>
@@ -155,7 +155,7 @@ h1{font-size:clamp(42px,6.6vw,74px)}
     <h2>Your customers have already seen that video</h2>
     <div class="pair">
       <div class="old"><h3>Your month now</h3><p>One tired ad, again and again.</p><div class="wall" id="old" aria-hidden="true"></div></div>
-      <div class="new"><h3>Your month with us</h3><p>50 fresh ads from 5 new ideas.</p><h4>10 AI videos</h4><div class="wall real" id="new"></div><h4>40 image ads</h4><div class="stills" id="stills" aria-hidden="true"></div></div>
+      <div class="new"><h3>Your month with us</h3><p>10 fresh videos from 5 new ideas, plus your bonus.</p><h4>10 AI videos</h4><div class="wall real" id="new"></div><h4>Bonus: 40 image ads</h4><div class="stills" id="stills" aria-hidden="true"></div></div>
     </div>
   </div>
 </section>
@@ -165,6 +165,7 @@ h1{font-size:clamp(42px,6.6vw,74px)}
 .get div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid #e6b9c3}
 .get b{font:500 clamp(58px,8vw,84px)/.9 var(--show);color:var(--wine)}
 .get h3{font-size:22px;margin-bottom:3px}
+.gift{display:inline-block;margin-left:6px;padding:4px 11px;border-radius:999px;background:var(--butter);color:var(--deep);font:800 14px/1.2 var(--text);vertical-align:3px}
 .also{margin-top:34px;background:var(--wine);color:#fff;border-radius:22px;padding:26px;display:grid;gap:14px}
 .also h3{font-size:20px}
 .also ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
@@ -176,8 +177,8 @@ h1{font-size:clamp(42px,6.6vw,74px)}
   <div class="in">
     <h2>What lands on your WhatsApp each month</h2>
     <div class="get">
-      <div><b>40</b><span><h3>Image ads</h3>8 for each new idea, ready to post or run.</span></div>
       <div><b>10</b><span><h3>AI videos</h3>5 ideas, 2 openings each. 15 to 30 seconds.</span></div>
+      <div><b>40</b><span><h3>Image ads <em class="gift">Bonus</em></h3>8 for each new idea, at no extra cost.</span></div>
       <div><b>1</b><span><h3>Ad check</h3>Send your results. We say what to stop, keep and remake.</span></div>
       <div><b>1</b><span><h3>Winner, remade</h3>Your best ad comes back in a new version next month.</span></div>
     </div>
@@ -206,7 +207,7 @@ h1{font-size:clamp(42px,6.6vw,74px)}
 <section class="band work" id="work" hidden><div class="in">
   <div class="top"><div><h2>Watch our work</h2><p>Sample ads we made with AI. Tap a video to hear it.</p></div><div class="arrows"><button id="prev" aria-label="Earlier videos"></button><button id="next" aria-label="More videos"></button></div></div>
   <div class="reel" id="reel" tabindex="0" aria-label="Sample videos"></div>
-  <h3 class="sub">And our image ads</h3>
+  <h3 class="sub">And your bonus image ads</h3>
   <div class="reel stat" id="reel2" tabindex="0" aria-label="Sample image ads"></div>
   <p class="note">Made to show our work. Prices in the samples are examples, and brands seen in them have not endorsed us.</p>
 </div></section>
@@ -236,7 +237,7 @@ h1{font-size:clamp(42px,6.6vw,74px)}
         <li><span><h3>Send your photos</h3>Product, price and real reviews, on WhatsApp.</span></li>
         <li><span><h3>Approve the scripts</h3>Nothing is made until you say yes.</span></li>
         <li><span><h3>Get your first 3 videos</h3>Within 5 working days of your yes.</span></li>
-        <li><span><h3>Get new ads every week</h3>Until all 40 image ads and 10 videos are with you.</span></li>
+        <li><span><h3>Get new ads every week</h3>Until all 10 videos and 40 bonus image ads are with you.</span></li>
       </ol>
     </div>
     <div class="chat">
@@ -278,7 +279,7 @@ h1{font-size:clamp(42px,6.6vw,74px)}
       <h2>Less than paying creators and a designer</h2>
       <div class="cmp">
         <div><h3>10 creator videos, plus a designer</h3><div class="track"><i style="width:100%;background:linear-gradient(90deg,var(--rose) 35.6%,#a5305c 35.6%)"></i></div><strong>₦480,000 to ₦1,350,000</strong><small>And you still brief, chase and collect.</small></div>
-        <div><h3>The Fresh Ads Plan</h3><div class="track"><i style="width:27%;background:var(--butter)"></i></div><strong>₦365,000</strong><small>40 image ads, 10 AI videos and the ad check.</small></div>
+        <div><h3>The Fresh Ads Plan</h3><div class="track"><i style="width:27%;background:var(--butter)"></i></div><strong>₦365,000</strong><small>10 AI videos and the ad check, plus 40 image ads as a bonus.</small></div>
         <small>Creators: ₦40,000 to ₦120,000 a video for paid ads (ugc.ng, 2026). Designer: ₦80,000 to ₦150,000 a month (Guardian Nigeria, 2026).</small>
       </div>
     </div>
@@ -286,6 +287,7 @@ h1{font-size:clamp(42px,6.6vw,74px)}
       <h3 id="cardH">5 places for January</h3>
       <div class="spots" id="spots" aria-hidden="true"></div>
       <div><div class="big">₦365,000</div><p>a month. Stop any month.</p></div>
+      <p><strong>10 AI videos</strong>, plus 40 image ads as a bonus.</p>
       <a class="btn wa" href="#top">Ask for a January place</a>
       <a class="btn alt" id="pay" hidden href="#price">Pay now and start</a>
       <p id="closeT">The January list closes on Friday 15 January, or when all 5 are taken. We work with 10 brands at a time.</p>
@@ -346,7 +348,7 @@ details p{padding:0 0 22px}
   <div class="in ask">
     <h2>Quick answers</h2>
     <div class="faq">
-      <details open><summary>How do you make 50 ads so fast?</summary><p>We use AI tools, so there is no shoot. A person writes, checks and approves every ad before you see it.</p></details>
+      <details open><summary>How do you make 10 videos so fast?</summary><p>We use AI tools, so there is no shoot. A person writes, checks and approves every ad before you see it.</p></details>
       <details><summary>Will these ads bring me sales?</summary><p>We promise the ads, not the sales. Your price, stock and replies matter too. What you get is more good ads to test, and a clear answer on which to keep.</p></details>
       <details><summary>Do you run the ads for me?</summary><p>No. You or your ads manager run them. We send each file ready to upload.</p></details>
       <details><summary>What about ad approval and labels?</summary><p>Adverts in Nigeria need ARCON approval. That fee is separate, and we talk about it before you pay. Meta may also show an "AI info" label on the ads.</p></details>
@@ -373,8 +375,8 @@ details p{padding:0 0 22px}
 <section class="band end">
   <div class="fall" aria-hidden="true"></div>
   <div class="in">
-    <h2>Give your customers something new to see</h2>
-    <p>40 image ads and 10 AI videos. ₦365,000. Love the first 3 videos, or your money back.</p>
+    <h2>Give your customers something new to watch</h2>
+    <p>10 AI videos, plus 40 image ads as a bonus. ₦365,000 a month. Love the first 3 videos, or your money back.</p>
     <a class="btn wa" href="#top">Ask for a January place</a>
     <div class="line" aria-hidden="true">
       <svg viewBox="0 0 110 250"><use href="#tube" style="--c:#ffb38f"/></svg>
@@ -383,7 +385,7 @@ details p{padding:0 0 22px}
       <svg viewBox="0 0 130 250"><use href="#pump" style="--c:#a5305c;--k:#7a1743"/></svg>
       <svg viewBox="0 0 120 250"><use href="#dropper" style="--c:#ffdf80;--m:#e8648a;--k:#7a1743"/></svg>
     </div>
-    <footer>Fresh Ads by Scaling System. Image and AI video ads for Nigerian beauty brands.</footer>
+    <footer>Fresh Ads by Scaling System. AI video ads for Nigerian beauty brands, with image ads as a bonus.</footer>
   </div>
 </section>
 <div class="stick" id="stick"><div><b>₦365,000 a month</b><span id="stickT">5 January places left</span></div><a class="btn wa" href="#price">Ask for a place</a></div>
