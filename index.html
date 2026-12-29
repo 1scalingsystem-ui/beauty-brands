@@ -265,6 +265,10 @@ h1{font-size:clamp(42px,6.6vw,74px)}
 .card{background:var(--butter);color:var(--deep);border-radius:28px;padding:clamp(26px,4vw,42px);display:grid;gap:18px;align-content:center}
 .card .big{font:800 clamp(50px,7.6vw,78px)/1.2 var(--text);letter-spacing:-.045em;white-space:nowrap}
 .card .big+p{font-size:19px}
+.was{text-decoration-line:line-through;text-decoration-thickness:.09em;white-space:nowrap}
+.card .was{display:block;font:700 clamp(25px,3.4vw,34px)/1.1 var(--text);letter-spacing:-.03em;color:#7a3a3f;text-decoration-color:#a5305c}
+.end .was{opacity:.8}
+.stick .was{display:block;font-size:14px;line-height:1.2;color:#7d4a5b}
 .spots{display:flex;gap:10px;align-items:flex-end}
 .spots svg{width:34px;height:70px}
 .spots .gone{opacity:.22}
@@ -286,7 +290,7 @@ h1{font-size:clamp(42px,6.6vw,74px)}
     <div class="card">
       <h3 id="cardH">5 places for January</h3>
       <div class="spots" id="spots" aria-hidden="true"></div>
-      <div><div class="big">₦365,000</div><p>a month. Stop any month.</p></div>
+      <div><s class="was">₦500,000</s><div class="big">₦365,000</div><p>a month. Stop any month.</p></div>
       <p><strong>10 AI videos</strong>, plus 40 image ads as a bonus.</p>
       <a class="btn wa" href="#top">Ask for a January place</a>
       <a class="btn alt" id="pay" hidden href="#price">Pay now and start</a>
@@ -376,7 +380,7 @@ details p{padding:0 0 22px}
   <div class="fall" aria-hidden="true"></div>
   <div class="in">
     <h2>Give your customers something new to watch</h2>
-    <p>10 AI videos, plus 40 image ads as a bonus. ₦365,000 a month. Love the first 3 videos, or your money back.</p>
+    <p>10 AI videos, plus 40 image ads as a bonus. <s class="was">₦500,000</s> ₦365,000 a month. Love the first 3 videos, or your money back.</p>
     <a class="btn wa" href="#top">Ask for a January place</a>
     <div class="line" aria-hidden="true">
       <svg viewBox="0 0 110 250"><use href="#tube" style="--c:#ffb38f"/></svg>
@@ -388,7 +392,7 @@ details p{padding:0 0 22px}
     <footer>Fresh Ads by Scaling System. AI video ads for Nigerian beauty brands, with image ads as a bonus.</footer>
   </div>
 </section>
-<div class="stick" id="stick"><div><b>₦365,000 a month</b><span id="stickT">5 January places left</span></div><a class="btn wa" href="#price">Ask for a place</a></div>
+<div class="stick" id="stick"><div><s class="was">₦500,000</s><b>₦365,000 a month</b><span id="stickT">5 January places left</span></div><a class="btn wa" href="#price">Ask for a place</a></div>
 
 <!-- Finish and movement -->
 <style>
